@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply font-body text-meross-dark bg-white;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-8 py-4 bg-meross-primary text-white font-semibold rounded-full transition-all duration-300 hover:bg-meross-primaryDark hover:shadow-lg hover:shadow-meross-primary/30 active:scale-95;
+  }
+  
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-6 py-3 bg-meross-dark text-white font-medium rounded-full transition-all duration-300 hover:bg-[#111827] active:scale-95;
+  }
+  
+  .btn-outline {
+    @apply inline-flex items-center justify-center px-6 py-3 border-2 border-meross-primary text-meross-primary font-semibold rounded-full transition-all duration-300 hover:bg-meross-primary hover:text-white active:scale-95;
+  }
+  
+  .card {
+    @apply bg-white rounded-2xl shadow-lg shadow-gray-100/50 border border-gray-100;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-meross-primary/20 focus:border-meross-primary transition-all duration-200;
+  }
+  
+  .section-padding {
+    @apply py-16 md:py-24 px-4 md:px-8;
+  }
+  
+  .container-custom {
+    @apply max-w-7xl mx-auto;
+  }
+
+  .glass-card {
+    @apply bg-white/10 backdrop-blur-md border border-white/20 shadow-xl;
+  }
+
+  .premium-glass {
+    @apply bg-white/5 backdrop-blur-xl border border-white/10 shadow-2xl transition-all duration-300;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-emerald-400 via-cyan-400 to-blue-500 bg-clip-text text-transparent;
+  }
+  
+  .bg-mesh {
+    background-image: 
+      radial-gradient(at 0% 0%, hsla(161, 71%, 48%, 0.15) 0px, transparent 50%),
+      radial-gradient(at 50% 0%, hsla(180, 80%, 40%, 0.1) 0px, transparent 50%),
+      radial-gradient(at 100% 0%, hsla(190, 70%, 50%, 0.15) 0px, transparent 50%);
+  }
+
+  .bg-grid-pattern {
+    background-image: radial-gradient(circle, #10B981 1px, transparent 1px);
+    background-size: 30px 30px;
+  }
+  
+  .bg-dots-pattern {
+    background-image: radial-gradient(circle, #E5E7EB 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F9FAFB;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #10B981;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #059669;
+}
